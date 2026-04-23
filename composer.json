@@ -5,7 +5,8 @@
   "version": "0.0.6",
   "require": {
     "php": "^8.0",
-    "ext-ds": "^1.4"
+    "ext-ds": "^2",
+    "php-ds/php-ds": "^2.0"
   },
   "autoload": {
     "psr-4": {
